@@ -1,0 +1,167 @@
+
+Report Summary
+
+┌──────────────────────────────────────────────────────────────────────────────────┬────────────┬─────────────────┬─────────┐
+│                                      Target                                      │    Type    │ Vulnerabilities │ Secrets │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ byrudrahobique/cicd-flask-app:7 (alpine 3.25.1)                                  │   alpine   │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/backports.tarfile-1.2.0.dist-info/METADA- │ python-pkg │        0        │    -    │
+│ TA                                                                               │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/blinker-1.9.0.dist-info/METADATA          │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/click-8.5.1.dist-info/METADATA            │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/flask-3.1.0.dist-info/METADATA            │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/gitdb-4.0.12.dist-info/METADATA           │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/gitpython-3.1.54.dist-info/METADATA       │ python-pkg │       17        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/itsdangerous-2.2.0.dist-info/METADATA     │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/jaraco_context-6.1.2.dist-info/METADATA   │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/jinja2-3.1.6.dist-info/METADATA           │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/markupsafe-3.0.4.dist-info/METADATA       │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/packaging-26.4.dist-info/METADATA         │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools-84.2.1.dist-info/METADATA      │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/autocommand-2.2.2.dis- │ python-pkg │        0        │    -    │
+│ t-info/METADATA                                                                  │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/backports.tarfile-1.2- │ python-pkg │        0        │    -    │
+│ .0.dist-info/METADATA                                                            │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/importlib_metadata-8.- │ python-pkg │        0        │    -    │
+│ 7.1.dist-info/METADATA                                                           │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco.text-4.0.0.dis- │ python-pkg │        0        │    -    │
+│ t-info/METADATA                                                                  │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco_context-6.1.0.- │ python-pkg │        0        │    -    │
+│ dist-info/METADATA                                                               │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/jaraco_functools-4.4.- │ python-pkg │        0        │    -    │
+│ 0.dist-info/METADATA                                                             │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/more_itertools-10.8.0- │ python-pkg │        0        │    -    │
+│ .dist-info/METADATA                                                              │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/packaging-26.3.dist-i- │ python-pkg │        0        │    -    │
+│ nfo/METADATA                                                                     │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/platformdirs-4.4.0.di- │ python-pkg │        0        │    -    │
+│ st-info/METADATA                                                                 │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/tomli-2.4.0.dist-info- │ python-pkg │        0        │    -    │
+│ /METADATA                                                                        │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/wheel-0.46.3.dist-inf- │ python-pkg │        0        │    -    │
+│ o/METADATA                                                                       │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/setuptools/_vendor/zipp-3.23.0.dist-info- │ python-pkg │        0        │    -    │
+│ /METADATA                                                                        │            │                 │         │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/smmap-5.0.3.dist-info/METADATA            │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/werkzeug-3.1.9.dist-info/METADATA         │ python-pkg │        0        │    -    │
+├──────────────────────────────────────────────────────────────────────────────────┼────────────┼─────────────────┼─────────┤
+│ usr/local/lib/python3.11/site-packages/wheel-0.48.0.dist-info/METADATA           │ python-pkg │        0        │    -    │
+└──────────────────────────────────────────────────────────────────────────────────┴────────────┴─────────────────┴─────────┘
+Legend:
+- '-': Not scanned
+- '0': Clean (no security findings detected)
+
+
+For OSS Maintainers: VEX Notice
+--------------------------------
+If you're an OSS maintainer and Trivy has detected vulnerabilities in your project that you believe are not actually exploitable, consider issuing a VEX (Vulnerability Exploitability eXchange) statement.
+VEX allows you to communicate the actual status of vulnerabilities in your project, improving security transparency and reducing false positives for your users.
+Learn more and start using VEX: https://trivy.dev/docs/v0.77/guide/supply-chain/vex/repo#publishing-vex-documents
+
+To disable this notice, set the TRIVY_DISABLE_VEX_NOTICE environment variable.
+
+
+Python (python-pkg)
+===================
+Total: 17 (HIGH: 16, CRITICAL: 1)
+
+┌──────────────────────┬─────────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+│       Library        │    Vulnerability    │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+├──────────────────────┼─────────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+│ GitPython (METADATA) │ CVE-2026-78676      │ CRITICAL │ fixed  │ 3.1.54            │ 3.1.59        │ gitpython: GitPython before 3.1.59 Remote Code Execution via │
+│                      │                     │          │        │                   │               │ Config Injection                                             │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78676                   │
+│                      ├─────────────────────┼──────────┤        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-114145     │ HIGH     │        │                   │ 3.2.1         │ GitPython: GitPython: arbitrary code execution via improper  │
+│                      │                     │          │        │                   │               │ submodule path validation                                    │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-114145                  │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-76218      │          │        │                   │ 3.1.58        │ gitpython: GitPython: Remote Code Execution via malicious    │
+│                      │                     │          │        │                   │               │ Git hooks                                                    │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-76218                   │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-76219      │          │        │                   │               │ gitpython: GitPython: Arbitrary File Overwrite via `git      │
+│                      │                     │          │        │                   │               │ read-tree` option injection                                  │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-76219                   │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-76220      │          │        │                   │               │ gitpython: GitPython: Arbitrary command execution via        │
+│                      │                     │          │        │                   │               │ crafted kwargs                                               │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-76220                   │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-76222      │          │        │                   │               │ gitpython: GitPython: Arbitrary file creation via path       │
+│                      │                     │          │        │                   │               │ traversal in .gitmodules submodule names...                  │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-76222                   │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-78675      │          │        │                   │ 3.1.59        │ GitPython: GitPython: Local file content disclosure via      │
+│                      │                     │          │        │                   │               │ malicious .gitmodules                                        │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78675                   │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-78677      │          │        │                   │               │ GitPython: GitPython: Arbitrary Code Execution via Path      │
+│                      │                     │          │        │                   │               │ Traversal                                                    │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-78677                   │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-87817      │          │        │                   │ 3.1.60        │ GitPython: GitPython: Remote Code Execution via Git          │
+│                      │                     │          │        │                   │               │ directory impersonation                                      │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-87817                   │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ CVE-2026-87819      │          │        │                   │               │ GitPython: GitPython: Denial of Service via crafted commit   │
+│                      │                     │          │        │                   │               │ author field                                                 │
+│                      │                     │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-87819                   │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-23mf-xhv8-69c2 │          │        │                   │ 3.2.0         │ GitPython: arbitrary file read via attacker-controlled       │
+│                      │                     │          │        │                   │               │ branch name in `Head.checkout()` (incomplete fix...          │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-23mf-xhv8-69c2            │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-3f7w-8rr8-f37f │          │        │                   │ 3.1.57        │ GitPython: Unguarded git option forwarding in                │
+│                      │                     │          │        │                   │               │ IndexFile.checkout() and TagReference.create() enables       │
+│                      │                     │          │        │                   │               │ arbitrary file...                                            │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-3f7w-8rr8-f37f            │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-94p4-4cq8-9g67 │          │        │                   │ 3.1.55        │ GitPython: Environment-variable exfiltration via             │
+│                      │                     │          │        │                   │               │ Repo.create_remote() / Remote.add() URL (incomplete fix of   │
+│                      │                     │          │        │                   │               │ GHSA-rwj8-pgh3-r573)...                                      │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-94p4-4cq8-9g67            │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-f9j4-qggq-h239 │          │        │                   │ 3.2.0         │ GitPython Remote.pull() refspec bypasses the --upload-pack   │
+│                      │                     │          │        │                   │               │ unsafe-option guard, enabling arbitrary command execution... │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-f9j4-qggq-h239            │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-jm78-9fvv-mhgr │          │        │                   │ 3.1.58        │ GitPython: git-config OPTION-name injection via              │
+│                      │                     │          │        │                   │               │ =/#/whitespace bypasses name validator, enabling forged      │
+│                      │                     │          │        │                   │               │ core.sshCommand/hooksPath...                                 │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-jm78-9fvv-mhgr            │
+│                      ├─────────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-m64x-33q8-m5h7 │          │        │                   │ 3.2.0         │ GitPython parse_actor_and_date() is vulnerable to quadratic  │
+│                      │                     │          │        │                   │               │ backtracking on malformed identity lines                     │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-m64x-33q8-m5h7            │
+│                      ├─────────────────────┤          │        │                   │               ├──────────────────────────────────────────────────────────────┤
+│                      │ GHSA-w8jc-g24h-crhw │          │        │                   │               │ GitPython command wrappers omit unsafe protocol and option   │
+│                      │                     │          │        │                   │               │ checks                                                       │
+│                      │                     │          │        │                   │               │ https://github.com/advisories/GHSA-w8jc-g24h-crhw            │
+└──────────────────────┴─────────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘
